@@ -1,0 +1,10 @@
+# Force GitHub Linguist to detect all file types — including markdown — in language stats
+# By default Linguist treats markdown as "documentation" and excludes it from the repo language bar
+*.md linguist-detectable=true
+*.md linguist-documentation=false
+
+# Apply the same to other text formats we may add later
+*.txt linguist-detectable=true
+*.yml linguist-detectable=true
+*.yaml linguist-detectable=true
+*.json linguist-detectable=true
